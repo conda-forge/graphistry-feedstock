@@ -9,7 +9,18 @@ Package license: BSD-3-Clause
 
 Summary: A visual graph analytics library.
 
-Documentation: https://pythonhosted.org/graphistry/
+Development: https://github.com/graphistry/pygraphistry
+
+Documentation: https://pygraphistry.readthedocs.io/
+
+PyGraphistry is a Python library for graph visualization, analytics, and AI,
+with optional GPU acceleration. It turns dataframes (pandas, Apache Arrow,
+RAPIDS cuDF) into interactive visualizations of graphs with millions of edges,
+queries graphs with GFQL (Cypher syntax or Python chains), and connects to
+graph databases and data platforms such as Neo4j, Amazon Neptune, Databricks,
+and Splunk. This conda package installs the core dependencies only; optional
+pip extras such as graphistry[ai], graphistry[umap-learn], graphistry[networkx],
+and graphistry[igraph] are not included and must be installed separately.
 
 Current build status
 ====================
