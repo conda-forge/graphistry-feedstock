@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: graphistry
-  version: "0.63.0"
+  version: "0.63.2"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/graphistry-${{ version }}.tar.gz
-  sha256: 42f853ba2ed5c1da03c080955e2f88c7aef99ed7f845bd998a9e2c06d7a15ae2
+  sha256: b9bc2157bf4b0c5c97b62f19ec2f8e9137f5ae1d95149c3bd6b16980450f3bee
 
 build:
   number: 0
